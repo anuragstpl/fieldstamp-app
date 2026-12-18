@@ -415,6 +415,30 @@
           "markdownDescription": "Denies the open_settings command without any pre-configured scope."
         },
         {
+          "description": "Enables the register_listener command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-register-listener",
+          "markdownDescription": "Enables the register_listener command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the register_listener command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-register-listener",
+          "markdownDescription": "Denies the register_listener command without any pre-configured scope."
+        },
+        {
+          "description": "Enables the remove_listener command without any pre-configured scope.",
+          "type": "string",
+          "const": "allow-remove-listener",
+          "markdownDescription": "Enables the remove_listener command without any pre-configured scope."
+        },
+        {
+          "description": "Denies the remove_listener command without any pre-configured scope.",
+          "type": "string",
+          "const": "deny-remove-listener",
+          "markdownDescription": "Denies the remove_listener command without any pre-configured scope."
+        },
+        {
           "description": "Enables the request_permissions command without any pre-configured scope.",
           "type": "string",
           "const": "allow-request-permissions",
@@ -475,10 +499,10 @@
           "markdownDescription": "Denies the show_banner command without any pre-configured scope."
         },
         {
-          "description": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-device-info`\n- `allow-check-permissions`\n- `allow-request-permissions`\n- `allow-location-start`\n- `allow-location-stop`\n- `allow-geocode`\n- `allow-save-to-gallery`\n- `allow-share-files`\n- `allow-open-maps`\n- `allow-open-settings`",
+          "description": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-device-info`\n- `allow-check-permissions`\n- `allow-request-permissions`\n- `allow-location-start`\n- `allow-location-stop`\n- `allow-geocode`\n- `allow-save-to-gallery`\n- `allow-share-files`\n- `allow-open-maps`\n- `allow-open-settings`\n- `allow-register-listener`\n- `allow-remove-listener`",
           "type": "string",
           "const": "default",
-          "markdownDescription": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-device-info`\n- `allow-check-permissions`\n- `allow-request-permissions`\n- `allow-location-start`\n- `allow-location-stop`\n- `allow-geocode`\n- `allow-save-to-gallery`\n- `allow-share-files`\n- `allow-open-maps`\n- `allow-open-settings`"
+          "markdownDescription": "Everything the app's screens need from the native side\n#### This default permission set includes:\n\n- `allow-show-banner`\n- `allow-hide-banner`\n- `allow-get-layout`\n- `allow-set-system-bars`\n- `allow-keep-awake`\n- `allow-device-info`\n- `allow-check-permissions`\n- `allow-request-permissions`\n- `allow-location-start`\n- `allow-location-stop`\n- `allow-geocode`\n- `allow-save-to-gallery`\n- `allow-share-files`\n- `allow-open-maps`\n- `allow-open-settings`\n- `allow-register-listener`\n- `allow-remove-listener`"
         }
       ]
     }

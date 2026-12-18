@@ -16,4 +16,6 @@ permissions = [
   "allow-share-files",
   "allow-open-maps",
   "allow-open-settings",
+  "allow-register-listener",
+  "allow-remove-listener",
 ]

@@ -17,6 +17,8 @@ const COMMANDS: &[&str] = &[
     "share_files",
     "open_maps",
     "open_settings",
+    "register_listener",
+    "remove_listener",
 ];
 
 fn main() {

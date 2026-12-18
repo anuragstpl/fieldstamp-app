@@ -37,7 +37,7 @@ SOCK=$(adb shell cat /proc/net/unix | grep -o "webview_devtools_remote_$PID" | h
 echo "pid=$PID sock=$SOCK"
 adb forward tcp:9222 "localabstract:$SOCK"
 sleep 2
-js "JSON.stringify({gps: document.getElementById('gps-text').innerText, chip: document.getElementById('project-chip-name').innerText, video: [document.getElementById('video').videoWidth, document.getElementById('video').videoHeight], camMsg: document.getElementById('cam-message').hidden ? '' : document.getElementById('cam-message-text').innerText})"
+js "JSON.stringify({banner: getComputedStyle(document.documentElement).getPropertyValue('--banner'), top: getComputedStyle(document.documentElement).getPropertyValue('--top'), gps: document.getElementById('gps-text').innerText, chip: document.getElementById('project-chip-name').innerText, video: [document.getElementById('video').videoWidth, document.getElementById('video').videoHeight], camMsg: document.getElementById('cam-message').hidden ? '' : document.getElementById('cam-message-text').innerText})"
 for i in $(seq 1 5); do adb emu geo fix 77.3653 28.6271 201 >/dev/null 2>&1; sleep 2; done
 js "JSON.stringify({gps: document.getElementById('gps-text').innerText})"
 shot 02-before-shot
@@ -53,5 +53,5 @@ P=$(cat "$OUT/first.txt"); [ -n "$P" ] && adb pull "$P" "$OUT/saved-photo.jpg"
 js "document.querySelector('[data-tab=projects]').click(), 'projects'"; sleep 3; shot 04-projects
 js "document.querySelector('[data-tab=map]').click(), 'map'"; sleep 3; shot 05-map
 js "document.querySelector('[data-tab=camera]').click(), document.getElementById('btn-layout').click(), 'layout'"; sleep 3; shot 06-layout
-adb logcat -d | grep -iE "fieldstamp|mobilekit|chromium|AndroidRuntime" | tail -300 > "$OUT/logcat.txt" 2>/dev/null || true
+adb logcat -d | grep -iE "fieldstamp|mobilekit|chromium|AndroidRuntime|Tauri" | tail -300 > "$OUT/logcat.txt" 2>/dev/null || true
 ls -la "$OUT"

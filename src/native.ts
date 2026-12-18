@@ -79,7 +79,7 @@ export async function setupChrome(bannerColor: string): Promise<void> {
     return;
   }
   document.documentElement.style.setProperty("--banner", "0px");
-  await addPluginListener<Layout>("mobilekit", "layout", apply);
+  await addPluginListener<Layout>("mobilekit", "layout", apply).catch((e) => console.warn("layout listener", e));
   apply(await kit<Layout>("get_layout"));
   await kit("set_system_bars", { dark: true }).catch(() => {});
   const adUnitId = platform === "ios" ? BANNER_AD_UNIT.ios : BANNER_AD_UNIT.android;
