@@ -8,7 +8,9 @@ import urllib.request
 import websocket  # pip install websocket-client
 
 pages = json.load(urllib.request.urlopen("http://127.0.0.1:9222/json"))
-page = next(p for p in pages if p.get("type") == "page")
+# The app's own page (an ad banner runs in a WebView of its own).
+page = next((p for p in pages if p.get("type") == "page" and "tauri.localhost" in p.get("url", "")),
+            next(p for p in pages if p.get("type") == "page"))
 ws = websocket.create_connection(page["webSocketDebuggerUrl"], timeout=60, suppress_origin=True)
 ws.send(json.dumps({"id": 1, "method": "Runtime.evaluate", "params": {
     "expression": sys.argv[1], "awaitPromise": True, "returnByValue": True}}))
