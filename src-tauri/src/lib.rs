@@ -76,6 +76,26 @@ fn percent_decode(s: &str) -> String {
     String::from_utf8_lossy(&out).into_owned()
 }
 
+/// The request body as bytes. Desktop and iOS send it raw; Android's WebView cannot hand a
+/// request body to the app, so there the page sends `{ "base64": "..." }` as JSON instead.
+fn body_bytes<'a>(request: &'a Request<'_>) -> Option<std::borrow::Cow<'a, [u8]>> {
+    use base64::Engine;
+    use std::borrow::Cow;
+    match request.body() {
+        InvokeBody::Raw(b) => Some(Cow::Borrowed(b.as_slice())),
+        InvokeBody::Json(v) => match v.get("base64").and_then(|s| s.as_str()) {
+            Some(s) => base64::engine::general_purpose::STANDARD.decode(s).ok().map(Cow::Owned),
+            None => v
+                .as_array()?
+                .iter()
+                .map(|n| n.as_u64().and_then(|n| u8::try_from(n).ok()))
+                .collect::<Option<Vec<u8>>>()
+                .map(Cow::Owned),
+        },
+    }
+}
+
+
 #[tauri::command]
 fn init(state: State<App>, new_id: String, default_name: String, now: i64) -> Res<Snapshot> {
     let mut s = state.store.lock().unwrap();
@@ -167,9 +187,10 @@ struct Written {
 /// thumb), `x-project`, `x-id`, and `x-meta` (URL-encoded JSON for the EXIF tags).
 #[tauri::command]
 fn photo_file(state: State<App>, request: Request<'_>) -> Res<Written> {
-    let InvokeBody::Raw(bytes) = request.body() else {
+    let Some(bytes) = body_bytes(&request) else {
         return Err("expected the image bytes".into());
     };
+    let bytes: &[u8] = &bytes;
     let header = |name: &str| request.headers().get(name).and_then(|v| v.to_str().ok()).unwrap_or("").to_string();
     let kind = header("x-kind");
     let project = header("x-project");
@@ -185,7 +206,7 @@ fn photo_file(state: State<App>, request: Request<'_>) -> Res<Written> {
         _ => return Err("unknown kind".into()),
     };
     let out = if kind == "thumb" {
-        bytes.clone()
+        bytes.to_vec()
     } else {
         let exif = ExifMeta {
             taken_ms: meta.taken_ms,

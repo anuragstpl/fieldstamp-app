@@ -31,7 +31,22 @@ export function call<T = void>(cmd: string, args?: Record<string, unknown>): Pro
 
 /** A command whose argument is raw bytes, with string headers. */
 export function callRaw<T>(cmd: string, bytes: Uint8Array, headers: Record<string, string>): Promise<T> {
+  // Android's WebView cannot hand a request body to the app, so Tauri sends JSON there:
+  // base64 keeps that small and quick (the Rust side accepts both).
+  if (platform === "android") return toBase64(bytes).then((base64) => invoke<T>(cmd, { base64 }, { headers }));
   return invoke<T>(cmd, bytes, { headers });
+}
+
+function toBase64(bytes: Uint8Array): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = () => {
+      const s = String(r.result);
+      resolve(s.slice(s.indexOf(",") + 1));
+    };
+    r.onerror = () => reject(r.error);
+    r.readAsDataURL(new Blob([bytes as BlobPart]));
+  });
 }
 
 export function kit<T = void>(cmd: string, args?: Record<string, unknown>): Promise<T> {

@@ -20,6 +20,7 @@ for n in E.parse('$OUT/ui.xml').getroot().iter('node'):
     else return 0; fi
   done
 }
+adb shell settings put global hide_error_dialogs 1   # no "isn't responding" dialogs over the test
 adb shell settings put system screen_off_timeout 600000
 adb shell svc power stayon true
 adb shell input keyevent KEYCODE_WAKEUP
