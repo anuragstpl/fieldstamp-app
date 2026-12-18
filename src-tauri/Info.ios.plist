@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSCameraUsageDescription</key>
+  <string>FieldStamp uses the camera to take your photos.</string>
+  <key>NSLocationWhenInUseUsageDescription</key>
+  <string>FieldStamp prints the place, coordinates and direction on each photo you take.</string>
+  <key>NSPhotoLibraryAddUsageDescription</key>
+  <string>FieldStamp saves your stamped photos to Photos.</string>
+  <key>NSPhotoLibraryUsageDescription</key>
+  <string>FieldStamp saves your stamped photos into an album for each project.</string>
+  <!-- AdMob app ID for FieldStamp (iOS) -->
+  <key>GADApplicationIdentifier</key>
+  <string>ca-app-pub-8720815874378650~6578471195</string>
+  <key>SKAdNetworkItems</key>
+  <array>
+    <dict>
+      <key>SKAdNetworkIdentifier</key>
+      <string>cstr6suwn9.skadnetwork</string>
+    </dict>
+  </array>
+</dict>
+</plist>

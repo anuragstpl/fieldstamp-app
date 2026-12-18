@@ -1,0 +1,19 @@
+[default]
+description = "Everything the app's screens need from the native side"
+permissions = [
+  "allow-show-banner",
+  "allow-hide-banner",
+  "allow-get-layout",
+  "allow-set-system-bars",
+  "allow-keep-awake",
+  "allow-device-info",
+  "allow-check-permissions",
+  "allow-request-permissions",
+  "allow-location-start",
+  "allow-location-stop",
+  "allow-geocode",
+  "allow-save-to-gallery",
+  "allow-share-files",
+  "allow-open-maps",
+  "allow-open-settings",
+]
