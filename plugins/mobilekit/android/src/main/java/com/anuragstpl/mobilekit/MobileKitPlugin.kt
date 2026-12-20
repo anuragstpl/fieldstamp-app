@@ -48,6 +48,7 @@ import com.google.android.gms.ads.AdRequest
 import com.google.android.gms.ads.AdSize
 import com.google.android.gms.ads.AdView
 import com.google.android.gms.ads.MobileAds
+import com.google.android.play.core.review.ReviewManagerFactory
 import java.io.File
 import java.io.IOException
 import java.util.Locale
@@ -241,6 +242,29 @@ class MobileKitPlugin(private val activity: Activity) : Plugin(activity) {
             c.isAppearanceLightStatusBars = !args.dark
             c.isAppearanceLightNavigationBars = !args.dark
             invoke.resolve()
+        }
+    }
+
+    /**
+     * Google Play's in-app review card. Google decides whether it actually appears
+     * (it caps how often a person sees it), so this always resolves, shown or not.
+     */
+    @Command
+    fun requestReview(invoke: Invoke) {
+        activity.runOnUiThread {
+            try {
+                val manager = ReviewManagerFactory.create(activity)
+                manager.requestReviewFlow().addOnCompleteListener { request ->
+                    if (request.isSuccessful) {
+                        manager.launchReviewFlow(activity, request.result)
+                            .addOnCompleteListener { invoke.resolve() }
+                    } else {
+                        invoke.resolve()
+                    }
+                }
+            } catch (e: Exception) {
+                invoke.resolve()
+            }
         }
     }
 

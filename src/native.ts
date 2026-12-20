@@ -104,3 +104,8 @@ export async function setupChrome(bannerColor: string): Promise<void> {
     console.warn("banner", e);
   }
 }
+
+/** Ask Google Play / the App Store for its rating card. The store decides whether it shows. */
+export function requestReview(): void {
+  kit("request_review").catch(() => {});
+}

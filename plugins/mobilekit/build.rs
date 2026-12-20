@@ -7,6 +7,7 @@ const COMMANDS: &[&str] = &[
     "get_layout",
     "set_system_bars",
     "keep_awake",
+    "request_review",
     "device_info",
     "check_permissions",
     "request_permissions",

@@ -7,6 +7,7 @@ import { askPermissions, inApp, kit, onMobile, permissions, setupChrome } from "
 import { FIELDS, saveSettings, settings, type FieldKey, type StampStyle } from "./settings";
 import { drawStamp, loadFonts, type StampData } from "./stamp";
 import { $, askText, closeSheet, confirmSheet, h, openSheet, sheetOpen, toast, whenSheetCloses } from "./ui";
+import { askIfDue, noteGoodMoment } from "./review";
 
 // ---- State ------------------------------------------------------------------------
 
@@ -231,6 +232,7 @@ async function shoot(): Promise<void> {
       { full, medium, thumb, raw },
     );
     await refresh(snapshot);
+    noteGoodMoment();
     if (data.lat === undefined) toast("Saved without a GPS position: no fix yet");
     else toast(gallery ? `Saved to DCIM › FieldStamp › ${cur.folder}` : "Saved");
   } catch (e) {
@@ -970,6 +972,7 @@ function setTab(t: typeof tab): void {
   $("screen-camera").hidden = t !== "camera";
   $("screen-projects").hidden = t !== "projects";
   $("screen-map").hidden = t !== "map";
+  if (t === "projects") askIfDue(10);
   if (t === "camera") {
     void startCamera();
     void startGps();
