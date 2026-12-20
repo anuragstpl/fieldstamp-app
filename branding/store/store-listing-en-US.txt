@@ -1,0 +1,41 @@
+App name: FieldStamp: GPS Map Camera
+Short description: Geotag photos with address, GPS coordinates, timestamp and compass. PDF reports
+
+Full description:
+FieldStamp is a GPS map camera for site visits, surveys, inspections, construction progress and deliveries. Every photo gets a geotag stamp with the address, GPS coordinates, date and time, compass direction, altitude and your note, and the same location details are written into the photo's standard EXIF tags. Every feature is included: no subscription, no watermark to pay off and no locked "pro" stamps. One small banner keeps it that way.
+
+A TIMESTAMP AND LOCATION STAMP YOU CAN TRUST
+• GPS accuracy is always on screen (for example ±4 m), so you know when the location fix is good
+• The address is looked up again as you move, and you can correct it; your correction sticks for that spot
+• Date and time with the time zone (GMT+05:30), and the direction the camera faced (Facing 47° NE)
+• A built-in level helps keep photos straight
+
+THREE STAMP STYLES
+• Survey: a compact card with a compass dial
+• Minimal: one thin line along the bottom
+• Report: a full-width panel with your project name
+• Choose what the photo stamp shows: address, latitude and longitude, date and time, facing, altitude, compass, note, project name and your own logo
+• Coordinates in decimal degrees or degrees, minutes and seconds; altitude in metres or feet
+
+ONE PHOTO PER SHOT, FILED BY PROJECT
+• Exactly one stamped photo per shot, saved to your gallery in DCIM › FieldStamp › your project (keep the unstamped original too if you want)
+• Full-resolution photos when your phone's camera offers them
+• Add a note once and it goes on every photo until you change it
+
+PHOTO REPORTS AND SHARING
+• Turn a project into a PDF site report in one tap: an index of every photo, then one photo per page with time, coordinates, direction and notes
+• Share one photo or the whole project to any chat, email or cloud storage app
+• Site map: see where each photo was taken, which way it faced and the order you walked, with distances to scale. Works offline.
+
+GOOD FOR
+• Proof of work and site visit photos for contractors, engineers and field staff
+• Land surveys, property and real estate photos, and insurance claims
+• Delivery and attendance proof with photo location, date and time
+• Travel photos with the place and time on them
+
+PRIVATE BY DESIGN
+• No account and no sign-up; we run no server
+• Your photos never leave your phone unless you share them
+• Location is used only while the camera or map is open
+
+Clear, high-contrast design that is easy to read outdoors.

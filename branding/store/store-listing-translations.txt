@@ -1,0 +1,227 @@
+Store listing translations for FieldStamp: GPS Map Camera.
+Each section below is one language. Use the text exactly as written: App name, Short description, Full description.
+
+===== LANGUAGE: es-419 (Spanish (Latin America)) =====
+App name: FieldStamp: Cámara GPS y Mapa
+Short description: Fotos con dirección, coordenadas GPS, fecha y hora, y brújula. Informes PDF
+Full description:
+FieldStamp es una cámara GPS para visitas de obra, topografía, inspecciones y entregas. Cada foto lleva un sello con la dirección, las coordenadas GPS, la fecha y hora, la orientación de la brújula, la altitud y tu nota, y los mismos datos de ubicación se guardan en las etiquetas EXIF. Todo está incluido: sin suscripción, sin marca de agua que pagar y sin sellos "pro" bloqueados. Un pequeño banner lo mantiene así.
+
+UN SELLO DE UBICACIÓN FIABLE
+• La precisión del GPS siempre a la vista (por ejemplo ±4 m)
+• La dirección se actualiza al moverte y puedes corregirla
+• Fecha y hora con zona horaria, y hacia dónde apuntaba la cámara (47° NE)
+• Nivel integrado para fotos rectas
+
+TRES ESTILOS DE SELLO
+• Survey, Minimal y Report, con el nombre de tu proyecto y tu propio logo
+• Elige qué se muestra: dirección, latitud y longitud, fecha y hora, orientación, altitud, brújula y nota
+
+FOTOS ORDENADAS POR PROYECTO
+• Una foto con sello por disparo, guardada en tu galería en DCIM › FieldStamp › tu proyecto
+• Crea un informe PDF de obra en un toque y compártelo por chat, correo o la nube
+• Mapa de la obra: dónde se tomó cada foto y hacia dónde miraba. Funciona sin conexión
+
+PRIVADO
+• Sin cuenta ni registro; no tenemos servidor
+• Tus fotos no salen de tu teléfono a menos que las compartas
+
+===== LANGUAGE: es-ES (Spanish (Spain)) =====
+App name: FieldStamp: Cámara GPS y Mapa
+Short description: Fotos con dirección, coordenadas GPS, fecha y hora, y brújula. Informes PDF
+Full description:
+FieldStamp es una cámara GPS para visitas de obra, topografía, inspecciones y entregas. Cada foto lleva un sello con la dirección, las coordenadas GPS, la fecha y hora, la orientación de la brújula, la altitud y tu nota, y los mismos datos de ubicación se guardan en las etiquetas EXIF. Todo está incluido: sin suscripción, sin marca de agua que pagar y sin sellos "pro" bloqueados. Un pequeño banner lo mantiene así.
+
+UN SELLO DE UBICACIÓN FIABLE
+• La precisión del GPS siempre a la vista (por ejemplo ±4 m)
+• La dirección se actualiza al moverte y puedes corregirla
+• Fecha y hora con zona horaria, y hacia dónde apuntaba la cámara (47° NE)
+• Nivel integrado para fotos rectas
+
+TRES ESTILOS DE SELLO
+• Survey, Minimal y Report, con el nombre de tu proyecto y tu propio logo
+• Elige qué se muestra: dirección, latitud y longitud, fecha y hora, orientación, altitud, brújula y nota
+
+FOTOS ORDENADAS POR PROYECTO
+• Una foto con sello por disparo, guardada en tu galería en DCIM › FieldStamp › tu proyecto
+• Crea un informe PDF de obra en un toque y compártelo por chat, correo o la nube
+• Mapa de la obra: dónde se tomó cada foto y hacia dónde miraba. Funciona sin conexión
+
+PRIVADO
+• Sin cuenta ni registro; no tenemos servidor
+• Tus fotos no salen de tu teléfono a menos que las compartas
+
+===== LANGUAGE: pt-BR (Portuguese (Brazil)) =====
+App name: FieldStamp: Câmera GPS e Mapa
+Short description: Fotos com endereço, coordenadas GPS, data e hora e bússola. Relatórios em PDF
+Full description:
+FieldStamp é uma câmera GPS para visitas de obra, topografia, vistorias e entregas. Cada foto recebe um carimbo com o endereço, as coordenadas GPS, a data e hora, a direção da bússola, a altitude e a sua anotação, e os mesmos dados de localização são gravados nas tags EXIF. Tudo está incluído: sem assinatura, sem marca d'água para pagar e sem carimbos "pro" bloqueados. Um pequeno banner mantém assim.
+
+UM CARIMBO DE LOCALIZAÇÃO CONFIÁVEL
+• A precisão do GPS sempre na tela (por exemplo ±4 m)
+• O endereço é atualizado quando você se move e pode ser corrigido
+• Data e hora com fuso horário, e para onde a câmera apontava (47° NE)
+• Nível embutido para fotos retas
+
+TRÊS ESTILOS DE CARIMBO
+• Survey, Minimal e Report, com o nome do projeto e a sua logo
+• Escolha o que aparece: endereço, latitude e longitude, data e hora, direção, altitude, bússola e anotação
+
+FOTOS ORGANIZADAS POR PROJETO
+• Uma foto carimbada por clique, salva na galeria em DCIM › FieldStamp › seu projeto
+• Gere um relatório de obra em PDF com um toque e compartilhe por chat, e-mail ou nuvem
+• Mapa da obra: onde cada foto foi tirada e para onde apontava. Funciona offline
+
+PRIVADO
+• Sem conta e sem cadastro; não temos servidor
+• Suas fotos só saem do celular se você compartilhar
+
+===== LANGUAGE: id (Indonesian) =====
+App name: FieldStamp: Kamera GPS & Peta
+Short description: Foto dengan alamat, koordinat GPS, tanggal, jam, dan kompas. Laporan PDF
+Full description:
+FieldStamp adalah kamera GPS untuk kunjungan proyek, survei, inspeksi, dan pengiriman. Setiap foto diberi stempel alamat, koordinat GPS, tanggal dan jam, arah kompas, ketinggian, dan catatanmu, dan data lokasi yang sama disimpan di tag EXIF foto. Semua fitur sudah termasuk: tanpa langganan, tanpa watermark berbayar, dan tanpa stempel "pro" yang dikunci. Satu banner kecil menjaganya tetap begitu.
+
+STEMPEL LOKASI YANG BISA DIPERCAYA
+• Akurasi GPS selalu tampil di layar (misalnya ±4 m)
+• Alamat diperbarui saat kamu bergerak, dan bisa kamu koreksi
+• Tanggal dan jam dengan zona waktu, serta arah kamera (47° NE)
+• Waterpass bawaan agar foto tetap lurus
+
+TIGA GAYA STEMPEL
+• Survey, Minimal, dan Report, dengan nama proyek dan logomu sendiri
+• Pilih yang ditampilkan: alamat, lintang dan bujur, tanggal dan jam, arah, ketinggian, kompas, dan catatan
+
+FOTO TERSUSUN PER PROYEK
+• Satu foto berstempel per jepretan, tersimpan di galeri di DCIM › FieldStamp › proyekmu
+• Buat laporan PDF proyek dengan satu ketukan dan bagikan lewat chat, email, atau cloud
+• Peta lokasi: di mana tiap foto diambil dan ke arah mana. Bisa offline
+
+PRIVASI
+• Tanpa akun dan tanpa pendaftaran; kami tidak punya server
+• Fotomu tidak keluar dari ponsel kecuali kamu membagikannya
+
+===== LANGUAGE: de-DE (German) =====
+App name: FieldStamp: GPS-Kamera & Karte
+Short description: Fotos mit Adresse, GPS-Koordinaten, Datum, Uhrzeit und Kompass. PDF-Berichte
+Full description:
+FieldStamp ist eine GPS-Kamera für Baustellenbesuche, Vermessung, Begehungen und Lieferungen. Jedes Foto bekommt einen Stempel mit Adresse, GPS-Koordinaten, Datum und Uhrzeit, Kompassrichtung, Höhe und deiner Notiz, und dieselben Standortdaten stehen auch in den EXIF-Tags. Alles ist enthalten: kein Abo, kein Wasserzeichen zum Freikaufen und keine gesperrten "Pro"-Stempel. Ein kleines Banner sorgt dafür, dass es so bleibt.
+
+EIN STANDORTSTEMPEL, DEM MAN TRAUEN KANN
+• Die GPS-Genauigkeit ist immer sichtbar (z. B. ±4 m)
+• Die Adresse wird beim Gehen aktualisiert und lässt sich korrigieren
+• Datum und Uhrzeit mit Zeitzone und Blickrichtung der Kamera (47° NO)
+• Eingebaute Wasserwaage für gerade Fotos
+
+DREI STEMPEL-STILE
+• Survey, Minimal und Report, mit Projektname und eigenem Logo
+• Wähle, was angezeigt wird: Adresse, Breiten- und Längengrad, Datum und Uhrzeit, Richtung, Höhe, Kompass und Notiz
+
+FOTOS NACH PROJEKT SORTIERT
+• Ein gestempeltes Foto pro Aufnahme, in der Galerie unter DCIM › FieldStamp › dein Projekt
+• Mit einem Tipp ein PDF-Baustellenbericht, teilbar per Chat, E-Mail oder Cloud
+• Baustellenkarte: wo jedes Foto entstand und wohin es zeigte. Funktioniert offline
+
+PRIVAT
+• Kein Konto, keine Anmeldung; wir betreiben keinen Server
+• Deine Fotos verlassen das Handy nur, wenn du sie teilst
+
+===== LANGUAGE: fr-FR (French (France)) =====
+App name: FieldStamp: Caméra GPS & Carte
+Short description: Photos avec adresse, coordonnées GPS, date, heure et boussole. Rapports PDF
+Full description:
+FieldStamp est un appareil photo GPS pour les visites de chantier, les relevés, les inspections et les livraisons. Chaque photo reçoit un tampon avec l'adresse, les coordonnées GPS, la date et l'heure, l'orientation de la boussole, l'altitude et votre note, et les mêmes données de localisation sont inscrites dans les balises EXIF. Tout est inclus : pas d'abonnement, pas de filigrane à payer et aucun tampon "pro" verrouillé. Une petite bannière permet qu'il en reste ainsi.
+
+UN TAMPON DE LOCALISATION FIABLE
+• La précision GPS toujours affichée (par exemple ±4 m)
+• L'adresse se met à jour quand vous bougez et peut être corrigée
+• Date et heure avec fuseau horaire, et direction de la prise de vue (47° NE)
+• Niveau intégré pour des photos bien droites
+
+TROIS STYLES DE TAMPON
+• Survey, Minimal et Report, avec le nom du projet et votre logo
+• Choisissez ce qui s'affiche : adresse, latitude et longitude, date et heure, orientation, altitude, boussole et note
+
+DES PHOTOS RANGÉES PAR PROJET
+• Une photo tamponnée par prise, enregistrée dans DCIM › FieldStamp › votre projet
+• Un rapport de chantier PDF en un geste, à partager par messagerie, e-mail ou cloud
+• Carte du chantier : où chaque photo a été prise et dans quelle direction. Fonctionne hors ligne
+
+CONFIDENTIEL
+• Pas de compte, pas d'inscription ; nous n'avons pas de serveur
+• Vos photos ne quittent votre téléphone que si vous les partagez
+
+===== LANGUAGE: it-IT (Italian) =====
+App name: FieldStamp: Fotocamera GPS
+Short description: Foto con indirizzo, coordinate GPS, data, ora e bussola. Report in PDF
+Full description:
+FieldStamp è una fotocamera GPS per sopralluoghi in cantiere, rilievi, ispezioni e consegne. Ogni foto riceve un timbro con indirizzo, coordinate GPS, data e ora, direzione della bussola, altitudine e la tua nota, e gli stessi dati di posizione sono salvati nei tag EXIF. Tutto è incluso: nessun abbonamento, nessuna filigrana da pagare e nessun timbro "pro" bloccato. Un piccolo banner fa sì che resti così.
+
+UN TIMBRO DI POSIZIONE AFFIDABILE
+• La precisione del GPS sempre visibile (ad esempio ±4 m)
+• L'indirizzo si aggiorna mentre ti sposti e puoi correggerlo
+• Data e ora con fuso orario, e la direzione della fotocamera (47° NE)
+• Livella integrata per foto dritte
+
+TRE STILI DI TIMBRO
+• Survey, Minimal e Report, con il nome del progetto e il tuo logo
+• Scegli cosa mostrare: indirizzo, latitudine e longitudine, data e ora, direzione, altitudine, bussola e nota
+
+FOTO ORDINATE PER PROGETTO
+• Una foto timbrata per scatto, salvata in galleria in DCIM › FieldStamp › il tuo progetto
+• Un report di cantiere in PDF con un tocco, da condividere in chat, e-mail o cloud
+• Mappa del cantiere: dove è stata scattata ogni foto e in che direzione. Funziona offline
+
+PRIVACY
+• Nessun account, nessuna registrazione; non abbiamo server
+• Le tue foto lasciano il telefono solo se le condividi
+
+===== LANGUAGE: ja-JP (Japanese) =====
+App name: FieldStamp: GPSマップカメラ
+Short description: 住所・GPS座標・日時・方位を写真に記録。現場写真のPDFレポートもワンタップ
+Full description:
+FieldStamp は、現場確認、測量、点検、配送のための GPS カメラです。撮影した写真に、住所、GPS 座標、日時、カメラの向き、標高、メモをスタンプとして入れ、同じ位置情報を写真の EXIF タグにも書き込みます。すべての機能が使えます。サブスクリプションも、透かしを消すための課金も、ロックされた「プロ版」スタンプもありません。小さなバナー広告ひとつでこの形を保っています。
+
+信頼できる位置スタンプ
+• GPS の精度を常に表示（例：±4 m）
+• 移動すると住所を再取得。手動で修正も可能
+• タイムゾーン付きの日時と、カメラの向き（47° 北東）
+• 写真をまっすぐ撮れる水準器付き
+
+3つのスタンプスタイル
+• Survey、Minimal、Report。プロジェクト名や自社ロゴも入れられます
+• 住所、緯度経度、日時、方位、標高、コンパス、メモから表示項目を選択
+
+プロジェクトごとに整理
+• 1回の撮影でスタンプ付き写真を1枚。ギャラリーの DCIM › FieldStamp › プロジェクト名 に保存
+• ワンタップで現場写真の PDF レポートを作成し、チャットやメール、クラウドで共有
+• 現場マップ：各写真の撮影場所と向きを表示。オフラインでも使えます
+
+プライバシー
+• アカウント登録不要。サーバーも運用していません
+• 共有しない限り、写真がスマートフォンの外に出ることはありません
+
+===== LANGUAGE: hi-IN (Hindi) =====
+App name: FieldStamp: GPS Map Camera
+Short description: फ़ोटो पर address, GPS coordinates, तारीख़-समय और compass की stamp। PDF रिपोर्ट
+Full description:
+FieldStamp साइट विज़िट, सर्वे, इंस्पेक्शन और डिलीवरी के लिए GPS map camera है। हर फ़ोटो पर address, GPS coordinates (latitude और longitude), तारीख़ और समय, compass दिशा, ऊँचाई और आपका नोट stamp होता है, और यही location जानकारी फ़ोटो के EXIF में भी सेव होती है। हर फ़ीचर शामिल है: कोई subscription नहीं, watermark हटाने के लिए कोई भुगतान नहीं और कोई लॉक "pro" stamp नहीं। एक छोटा banner इसे ऐसा ही रखता है।
+
+भरोसेमंद LOCATION STAMP
+• GPS accuracy हमेशा स्क्रीन पर (जैसे ±4 m)
+• चलते समय address फिर से लिया जाता है, और आप उसे सुधार सकते हैं
+• Time zone के साथ तारीख़-समय, और कैमरा किस दिशा में था (47° NE)
+• सीधी फ़ोटो के लिए built-in level
+
+तीन STAMP स्टाइल
+• Survey, Minimal और Report, project का नाम और आपका logo
+• चुनें क्या दिखे: address, latitude-longitude, तारीख़-समय, दिशा, ऊँचाई, compass और नोट
+
+PROJECT के हिसाब से फ़ोटो
+• हर शॉट पर एक stamped फ़ोटो, gallery में DCIM › FieldStamp › आपका project में सेव
+• एक टैप में PDF site report बनाएँ और WhatsApp, email या cloud पर शेयर करें
+• Site map: हर फ़ोटो कहाँ और किस दिशा में ली गई। Offline भी काम करता है
+
+निजी
+• कोई account या sign-up नहीं; हमारा कोई server नहीं
+• आपकी फ़ोटो फ़ोन से बाहर तभी जाती हैं जब आप शेयर करें
