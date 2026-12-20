@@ -33,8 +33,11 @@ android {
             isMinifyEnabled = false
         }
         getByName("release") {
+            // R8 stays off: with it on, AGP 9 stripped the constructor Room needs to
+            // create WorkManager's database (pulled in by Google Mobile Ads), and every
+            // release build crashed at start-up. Release now runs the tested debug code.
             optimization {
-               enable = true
+               enable = false
             }
             proguardFiles(
                 *fileTree(".") {
