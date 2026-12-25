@@ -1,0 +1,1 @@
+Row: 0 _display_name=FS_20261225_021508.jpg, relative_path=DCIM/FieldStamp/My site/, _size=97029, width=1392, height=1856
